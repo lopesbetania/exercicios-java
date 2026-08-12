@@ -1,0 +1,16 @@
+{
+  "version": "0.2.0",
+  "configurations": [
+    {
+      "name": "Compilar e Rodar",
+      "type": "java",
+      "name": "Launch TesteLSE",
+      "request": "launch",
+      "mainClass": "revisaoprova2.TesteLSE",
+      "projectName": "revisaoProva2",
+      "cwd": "${workspaceFolder}",
+      "console": "integratedTerminal",
+      "preLaunchTask": "Compilar e Rodar"
+    }
+  ]
+}

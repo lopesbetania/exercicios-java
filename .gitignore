@@ -1,0 +1,11 @@
+# Ignorar JDK instalado e arquivos binários
+Oracle_JDK-24/
+*.class
+bin/
+
+# Ignorar metadados de IDEs (Eclipse, etc.)
+.metadata/
+.recommenders/
+.settings/
+.project
+.classpath

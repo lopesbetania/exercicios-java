@@ -1,0 +1,42 @@
+{
+  "version": "2.0.0",
+  "tasks": [
+    {
+      "label": "Compilar e Rodar",
+      "type": "shell",
+      "command": "powershell",
+      "args": [
+        "-Command",
+        "cd '${workspaceFolder}'; javac -d bin src\\revisaoprova2\\No.java src\\revisaoprova2\\LSEncadeada.java src\\revisaoprova2\\TesteLSE.java; java -cp bin revisaoprova2.TesteLSE"
+      ],
+      "group": {
+        "kind": "build",
+        "isDefault": true
+      },
+      "presentation": {
+        "echo": true,
+        "reveal": "always",
+        "focus": true,
+        "panel": "shared"
+      },
+      "problemMatcher": []
+    },
+    {
+      "label": "Só Compilar",
+      "type": "shell",
+      "command": "powershell",
+      "args": [
+        "-Command",
+        "cd '${workspaceFolder}'; javac -d bin src\\revisaoprova2\\No.java src\\revisaoprova2\\LSEncadeada.java src\\revisaoprova2\\TesteLSE.java"
+      ],
+      "group": "build",
+      "presentation": {
+        "echo": true,
+        "reveal": "always",
+        "focus": false,
+        "panel": "shared"
+      },
+      "problemMatcher": []
+    }
+  ]
+}
